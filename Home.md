@@ -1,1 +1,2 @@
-- Chapter1
+- [Chapter1](https://github.com/horie1024/deep-learning-from-scratch/wiki/Chapter1)
+- [Chapter2](https://github.com/horie1024/deep-learning-from-scratch/wiki/Chapter2)
