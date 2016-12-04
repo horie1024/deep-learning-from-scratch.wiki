@@ -47,4 +47,3 @@ RuntimeError: Python is not installed as a framework. The Mac OS X backend will 
   - http://qiita.com/nnsnodnb/items/e8fc72ebe851b8c55a90
 
 
-
