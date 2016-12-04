@@ -25,3 +25,21 @@ Traceback (most recent call last):
 ImportError: No module named 'matplotlib.pyplot'; 'matplotlib' is not a package
 ```
 
+- これはコードをmatplotlib.pyというファイル名で保存してしまっていたため。matplotlib.pyからmatplotlib_sample.pyにリネーム。
+- 次は別のエラーが発生
+
+```bash
+python matplotlib_sample.py
+Traceback (most recent call last):
+  File "matplotlib_sample.py", line 2, in <module>
+    import matplotlib.pyplot as plt
+  File ".pyenv/versions/3.4.1/lib/python3.4/site-packages/matplotlib/pyplot.py", line 114, in <module>
+    _backend_mod, new_figure_manager, draw_if_interactive, _show = pylab_setup()
+  File ".pyenv/versions/3.4.1/lib/python3.4/site-packages/matplotlib/backends/__init__.py", line 32, in pylab_setup
+    globals(),locals(),[backend_name],0)
+  File ".pyenv/versions/3.4.1/lib/python3.4/site-packages/matplotlib/backends/backend_macosx.py", line 24, in <module>
+    from matplotlib.backends import _macosx
+RuntimeError: Python is not installed as a framework. The Mac OS X backend will not be able to function correctly if Python is not installed as a framework. See the Python documentation for more information on installing Python as a framework on Mac OS X. Please either reinstall Python as a framework, or try one of the other backends. If you are Working with Matplotlib in a virtual enviroment see 'Working with Matplotlib in Virtual environments' in the Matplotlib FAQ
+```
+
+- 
