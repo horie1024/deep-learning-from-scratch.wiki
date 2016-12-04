@@ -46,4 +46,4 @@ RuntimeError: Python is not installed as a framework. The Mac OS X backend will 
   - 参考
   - http://qiita.com/nnsnodnb/items/e8fc72ebe851b8c55a90
 
-
+![](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter1/img/matpplotlab_sample.png)
