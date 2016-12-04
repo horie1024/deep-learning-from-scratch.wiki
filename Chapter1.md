@@ -4,7 +4,9 @@
 - pythonのバージョンは`3.4.1`をインストール。
 - ライブラリとしてpipでnumpy、matplotlibをインストール。
   - `pip install numpy matplotlib`
-
+- Rubyのgemfileと同様な仕組みでライブラリのバージョンを固定。
+  - http://qiita.com/gymnstcs/items/9a9e0f1ed5bb0f969490
+  - `pip install -r requirements.txt`
 
 # 1.6
 - matplotlibを動かそうとすると上手く動かない
