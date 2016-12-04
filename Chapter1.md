@@ -47,3 +47,20 @@ RuntimeError: Python is not installed as a framework. The Mac OS X backend will 
   - http://qiita.com/nnsnodnb/items/e8fc72ebe851b8c55a90
 
 ![](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter1/img/matpplotlab_sample.png)
+
+# 1.6.3
+- [Lenna.jpg](https://github.com/horie1024/deep-learning-from-scratch/blob/master/chapter1/img/Lenna.jpg)をmatplotlib.imagemジュールで表示した際以下のエラーが発生。
+
+```bash
+$ python matplotlib_image_sample.py
+Traceback (most recent call last):
+  File "matplotlib_image_sample.py", line 4, in <module>
+    img = imread('img/Lenna.jpg')
+  File ".pyenv/versions/3.4.1/lib/python3.4/site-packages/matplotlib/image.py", line 1310, in imread
+    'more images' % list(six.iterkeys(handlers)))
+ValueError: Only know how to handle extensions: ['png']; with Pillow installed matplotlib can handle more images
+```
+
+- png以外の拡張子には対応していないらしいので`Pillow`をインストールする
+  - `pip install Pillow`
+  - その結果問題なく表示された。
