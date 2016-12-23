@@ -28,4 +28,10 @@
 
 ### ステップ関数のグラフ
 
+[コード](https://github.com/horie1024/deep-learning-from-scratch/blob/master/chapter3/step_function.py)
+
 ![](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter3/img/step_function.png)
+
+### シグモイド関数のグラフ
+
+[コード]()
