@@ -34,4 +34,6 @@
 
 ### シグモイド関数のグラフ
 
-[コード]()
+[コード](https://github.com/horie1024/deep-learning-from-scratch/blob/master/chapter3/sigmoid_function.py)
+
+![](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter3/img/sigmoid_function.png)
