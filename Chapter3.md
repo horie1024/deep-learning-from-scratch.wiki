@@ -11,8 +11,21 @@
 - パーセプトロンからニューラルネットワークに進む上で活性化関数が重要になる
 
 ## 3.2
+- NumPyの配列に対しての不等号による演算 -> bool値の配列になる
+  ```
+  x = np.array[-1.0, 1.0, 2.0]
+  y = x > 0
+  y
+  array([False, True, True], dtype=bool)
+  ```
+
+  - y.astype(np.int)でintの配列に変換。astypeの引数に変換したい型を指定。
 - 活性化関数には代表的なものが幾つかある。
   - ステップ関数
   - シグモイド関数
   - ReLU(Rectified Linear Unit)関数
     - 最近はReLUがよく使われる。
+
+### ステップ関数のグラフ
+
+![](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter3/img/step_function.png)
