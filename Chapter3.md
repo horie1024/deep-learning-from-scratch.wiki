@@ -50,3 +50,12 @@
 [コード](https://github.com/horie1024/deep-learning-from-scratch/blob/master/chapter3/relu_function.py)
 
 ![](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter3/img/relu_function.png)
+
+## 3.3 多次元行列の計算
+
+- 多次元行列で重みを表すと行列の内積を求めることで入力を簡単に計算できる。
+
+## 3.4 3層ニューラルネットワークの実装
+
+- 
+
