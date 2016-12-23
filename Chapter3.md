@@ -24,6 +24,7 @@
   - ステップ関数
   - シグモイド関数
   - ReLU(Rectified Linear Unit)関数
+　　- 出力が0以下なら0、0を超えていればそのまま出力する。
     - 最近はReLUがよく使われる。
 - 線形関数と非線形関数
   - ステップ関数、シグモイド関数、ReLU関数は非線形関数。
@@ -43,3 +44,9 @@
 [コード](https://github.com/horie1024/deep-learning-from-scratch/blob/master/chapter3/sigmoid_function.py)
 
 ![](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter3/img/sigmoid_function.png)
+
+### ReLU関数
+
+[コード](https://github.com/horie1024/deep-learning-from-scratch/blob/master/chapter3/relu_function.py)
+
+![](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter3/img/relu_function.png)
