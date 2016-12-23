@@ -4,3 +4,9 @@
 - それぞれの入力信号に重みw1、w2が乗算され、その総和が**閾値**を超える場合のみ1を出力する。これを「ニューロンが発火する」という。
 
 ![perceptron](https://raw.githubusercontent.com/horie1024/deep-learning-from-scratch/master/chapter2/img/perceptron.png)
+
+- 1層のパーセプトロンは線形な領域の分類しかできない。
+- 排他的論理和XORを1層のパーセプトロンで分類するこはできない。なぜなら非線形な領域の分類はできないから。
+- パーセプトロンでXORを表現するには、パーセプトロンの層を重ねれば良い。
+  - 層を重ねたパーセプトロンを多層パーセプトロンと言う。
+- XORはAND、OR、NANDを使えば簡単に実装できる。
